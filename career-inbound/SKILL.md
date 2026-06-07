@@ -1,9 +1,9 @@
 ---
-name: recruiter-scheduling
-description: Handle inbound recruiter and job-search scheduling emails. Use when the user asks about a recruiter email, latest recruiter message, interview scheduler, Calendly/Ashby/Greenhouse-style booking link, finding a time for an interview or intro call, drafting a short booking reply, verifying a scheduler confirmation, or accepting a matching calendar invite after booking.
+name: career-inbound
+description: Handle inbound career and job-search messages, starting with recruiter scheduling emails. Use when the user asks about a recruiter email, latest recruiter message, career inbound, interview scheduler, Calendly/Ashby/Greenhouse-style booking link, finding a time for an interview or intro call, drafting a short booking reply, verifying a scheduler confirmation, or accepting a matching calendar invite after booking.
 ---
 
-# Recruiter Scheduling
+# Career Inbound
 
 ## Overview
 
