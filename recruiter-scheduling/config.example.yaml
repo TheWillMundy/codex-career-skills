@@ -1,0 +1,24 @@
+identity:
+  name: "Your Name"
+  email: "you@example.com"
+  phone: ""
+  linkedin: ""
+
+calendars:
+  primary: "primary"
+  work: "your-work-calendar@example.com"
+
+availability:
+  timezone: "America/New_York"
+  preferred_days:
+    - Tuesday
+    - Wednesday
+    - Thursday
+  additional_preferences: >
+    Prefer afternoon slots. Treat workplace/location blocks as context,
+    not actual busy time. Avoid scheduling directly against meetings
+    when easy.
+
+email_replies: >
+  Keep replies warm, casual, and non-overexplained.
+  Prefer simple confirmation language and sign off with your first name.

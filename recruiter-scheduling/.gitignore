@@ -1,0 +1,4 @@
+config.yaml
+references/email-style.md
+*.local.yaml
+.DS_Store
